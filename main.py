@@ -1,0 +1,6 @@
+print("Erkinova Shahlo")
+print(88+49)
+print("Shahlo", "Erkinova", "7", sep="$*$*")
+print("Hello", end=" ")
+print("World")
+print("Shahlo", "Erkinova", end=" " ,sep="$$")
